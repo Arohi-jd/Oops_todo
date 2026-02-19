@@ -11,7 +11,6 @@ npm run dev
 
 Server will run on http://localhost:3000
 
-Available endpoints:
 
 - `POST /students` - create student (JSON body: name, email, course, year)
 - `GET /students` - list all students
